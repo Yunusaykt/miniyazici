@@ -1,5 +1,5 @@
 ﻿; Mini Yazıcı kurulum sihirbazı (Inno Setup 6). Derlemek için: kurulum\derle.ps1
-#define Surum "1.1.0"
+#define Surum "1.1.1"
 [Setup]
 AppId={{6E1B7C52-3D0A-4B57-9C1E-5D8F2A9B7C10}
 AppName=Mini Yazıcı

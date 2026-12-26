@@ -10,7 +10,7 @@
     <RootNamespace>MiniYazici</RootNamespace>
     <ApplicationIcon>Varlik\simge.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <Product>Mini Yazıcı</Product>
     <AssemblyTitle>Mini Yazıcı</AssemblyTitle>
     <SatelliteResourceLanguages>tr</SatelliteResourceLanguages>

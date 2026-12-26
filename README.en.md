@@ -67,6 +67,14 @@ The printer connects to one device at a time. If it can't be found, close its ph
 
 You can change the language under **Settings > Appearance > Language**.
 
+## AykutTech apps
+
+If you find Mini Yazıcı useful, have a look at the web apps on [aykuttech.web.app](https://aykuttech.web.app/) (in Turkish):
+
+- [CizAPP](https://cizapp.web.app/): a digital notebook for drawing and notes.
+- [Oda Kumbarası](https://oda-kumbarasi.web.app/): track shared expenses and debts in one place.
+- [AykutTechPlay](https://aykuttechplay.web.app/): games you play in the browser.
+
 ## Privacy
 
 The app sends nothing to the internet and needs no account. Settings and print history stay on your computer in `%LOCALAPPDATA%\MiniYazici`.

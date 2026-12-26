@@ -9,7 +9,8 @@ namespace MiniYazici;
 
 public partial class App : Application
 {
-    const string Kimlik = "MiniYazici.TekKopya";
+    /// <summary>Aynı anda tek kopya çalışır. Ayrı ayar klasörüyle açılan deneme kopyası bunun dışındadır.</summary>
+    static readonly string Kimlik = "MiniYazici.TekKopya" + (Environment.GetEnvironmentVariable("MINIYAZICI_KLASOR") is { Length: > 0 } ? ".Deneme" : "");
     static Mutex? _tek;
     public static Ayarlar Ayar { get; private set; } = new();
     public static Yonetici Yon { get; private set; } = null!;

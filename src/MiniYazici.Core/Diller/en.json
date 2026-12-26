@@ -441,5 +441,8 @@
   "{0} zaten bilgisayarın kendi adresi. Boş bir adres seç ya da yukarıdan \"Bilgisayar\" seçeneğini kullan.": "{0} is already this computer's own address. Pick a free one, or use the \"Computer\" option above.",
   "{0}:{1} açılamadı: {2}": "Could not open {0}:{1}: {2}",
   "{0}:{1} başka bir program tarafından kullanılıyor.": "{0}:{1} is used by another program.",
-  "{0}/{1}. kopya": "copy {0}/{1}"
+  "{0}/{1}. kopya": "copy {0}/{1}",
+  "AykutTech uygulamalarını da dene": "Try the AykutTech apps too",
+  "CizAPP ile çiz ve not al, Oda Kumbarası ile ortak harcamaları takip et, AykutTechPlay ile tarayıcıda oyun oyna.": "Draw and take notes with CizAPP, track shared expenses with Oda Kumbarası, and play browser games on AykutTechPlay. The apps are in Turkish.",
+  "Siteyi tarayıcıda aç": "Open the site in your browser"
 }

@@ -33,7 +33,7 @@ public class DilTestleri
     }
 
     /// <summary>İki dilde de aynı yazılanlar.</summary>
-    static readonly HashSet<string> Ayni = ["Mini Yazıcı", "PDF, Word, Excel", "Normal", "HD", "Poster", "English", "Türkçe", "58 mm", "80 mm", "ç ğ ı i ö ş ü", "Ç Ğ I İ Ö Ş Ü"];
+    static readonly HashSet<string> Ayni = ["Mini Yazıcı", "PDF, Word, Excel", "Normal", "HD", "Poster", "English", "Türkçe", "58 mm", "80 mm", "ç ğ ı i ö ş ü", "Ç Ğ I İ Ö Ş Ü", "aykuttech.web.app"];
 
     [Fact]
     public void HerMetninIngilizcesiVar()

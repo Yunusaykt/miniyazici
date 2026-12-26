@@ -24,6 +24,7 @@ public partial class AyarSayfasi : UserControl
         Sinir.Deger = a.GecmisSiniri; Sinir.Oynadi += () => { a.GecmisSiniri = (int)Sinir.Deger; a.Kaydet(); };
         Klasor.Click += (_, _) => { Directory.CreateDirectory(Gecmis.Klasor); Process.Start("explorer.exe", $"\"{Ayarlar.Klasor}\""); };
         GunlukAc.Click += (_, _) => { if (File.Exists(App.GunlukYolu)) Process.Start(new ProcessStartInfo(App.GunlukYolu) { UseShellExecute = true }); };
+        Site.Click += (_, _) => Process.Start(new ProcessStartInfo("https://aykuttech.web.app/") { UseShellExecute = true });
         Surum.Text = "Mini Yazıcı " + typeof(App).Assembly.GetName().Version?.ToString(3);
         IsVisibleChanged += async (_, _) => { if (IsVisible) { Baslangic.IsChecked = App.BaslangictaMi; await Yenile(); } };
     }

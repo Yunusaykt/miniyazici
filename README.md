@@ -65,6 +65,14 @@ Yazıcı aynı anda tek yere bağlanır. Bulunamıyorsa önce telefondaki uygula
 
 Dili **Ayarlar > Görünüm > Dil** bölümünden değiştirebilirsin.
 
+## AykutTech uygulamaları
+
+Mini Yazıcı işine yaradıysa [aykuttech.web.app](https://aykuttech.web.app/) adresindeki web uygulamalarına da bir bak:
+
+- [CizAPP](https://cizapp.web.app/): Çizim yapıp not aldığın dijital defter.
+- [Oda Kumbarası](https://oda-kumbarasi.web.app/): Ortak harcamaları ve borçları tek yerde takip edersin.
+- [AykutTechPlay](https://aykuttechplay.web.app/): Tarayıcıda oynanan oyunlar.
+
 ## Gizlilik
 
 Program internete bir şey göndermez, hesap istemez. Ayarlar ve baskı geçmişi bilgisayarında, `%LOCALAPPDATA%\MiniYazici` klasöründe durur.
