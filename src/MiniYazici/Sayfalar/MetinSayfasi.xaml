@@ -1,0 +1,16 @@
+<l:DuzenSayfasi x:Class="MiniYazici.Sayfalar.MetinSayfasi" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:l="clr-namespace:MiniYazici">
+  <StackPanel>
+    <TextBlock Style="{StaticResource Baslik}" Text="Metin"/>
+    <ComboBox x:Name="Sablon" Margin="0,8,0,8" AutomationProperties.Name="Hazır şablon"/>
+    <TextBox x:Name="Yazi" AcceptsReturn="True" TextWrapping="Wrap" Height="190" VerticalContentAlignment="Top" VerticalScrollBarVisibility="Auto" SpellCheck.IsEnabled="False" AutomationProperties.Name="Metin"/>
+    <TextBlock Style="{StaticResource Not}" FontSize="12" Margin="2,6,0,0" Text="Satır başına # başlık, [ ] kutucuk, - madde yapar. --- çizgi çeker."/>
+    <TextBlock Style="{StaticResource Etiket}" Text="Yazı tipi"/>
+    <ComboBox x:Name="Tip" AutomationProperties.Name="Yazı tipi"/>
+    <l:Ayarli x:Name="Punto" Ad="Boyut" EnAz="14" EnCok="120" Varsayilan="28"/>
+    <l:Ayarli x:Name="Aralik" Ad="Satır aralığı" Birim="%" EnAz="90" EnCok="220" Adim="5" Varsayilan="125"/>
+    <TextBlock Style="{StaticResource Etiket}" Text="Hizalama"/>
+    <l:Bolmeli x:Name="Hiza" Secenekler="Sol|Orta|Sağ"/>
+    <CheckBox x:Name="Kalin" Content="Kalın" Margin="0,14,0,7"/><CheckBox x:Name="Italik" Content="İtalik"/>
+    <CheckBox x:Name="Afis" Content="Afiş (kağıt boyunca dev yazı)"/>
+  </StackPanel>
+</l:DuzenSayfasi>

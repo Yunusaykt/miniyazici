@@ -1,0 +1,36 @@
+<UserControl x:Class="MiniYazici.BaskiEkrani" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:l="clr-namespace:MiniYazici">
+  <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition Width="318"/><ColumnDefinition Width="*"/><ColumnDefinition Width="246"/></Grid.ColumnDefinitions>
+    <Border Style="{StaticResource Kart}" Padding="18,16,6,6"><ScrollViewer VerticalScrollBarVisibility="Auto" Padding="0,0,12,12" x:Name="Editor" Focusable="False"/></Border>
+    <Grid Grid.Column="1" Margin="14,0">
+      <Border Background="{DynamicResource Yuzey2}" CornerRadius="16"/>
+      <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" Padding="16" x:Name="Kaydir" Focusable="False">
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" x:Name="Kagitlar" Margin="0,6,0,50"/></ScrollViewer>
+      <TextBlock x:Name="Bos" Style="{StaticResource Not}" FontSize="14" LineHeight="21" TextAlignment="Center" MaxWidth="260" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+      <Border VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0,0,0,12" Background="{DynamicResource Yuzey}" BorderBrush="{DynamicResource Kenar}" BorderThickness="1" CornerRadius="12" Padding="4" x:Name="AltCubuk">
+        <StackPanel Orientation="Horizontal"><Button Style="{StaticResource IkonDugme}" Content="&#xE738;" x:Name="Kucult" ToolTip="Önizlemeyi küçült" Width="30" Height="30" MinHeight="30"/>
+          <TextBlock x:Name="Olcu" VerticalAlignment="Center" Margin="10,0" FontSize="12.5"/>
+          <Button Style="{StaticResource IkonDugme}" Content="&#xE710;" x:Name="Buyut" ToolTip="Önizlemeyi büyüt" Width="30" Height="30" MinHeight="30"/></StackPanel></Border>
+    </Grid>
+    <Border Grid.Column="2" Style="{StaticResource Kart}">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Bottom">
+          <Border x:Name="UyariKap" Style="{StaticResource UyariKutusu}" Margin="0,0,0,10" Visibility="Collapsed"><TextBlock x:Name="UyariYazi" TextWrapping="Wrap" FontSize="12" Foreground="{DynamicResource Uyari}"/></Border>
+          <Button x:Name="Yazdir" Style="{StaticResource Ana}" Height="50" FontSize="16" ToolTip="Yazdır (Ctrl+P)"/>
+          <Button x:Name="Kaydet" Margin="0,8,0,0" Content="Resim olarak kaydet"/>
+        </StackPanel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel Margin="0,0,4,8">
+          <TextBlock Style="{StaticResource AltBaslik}" Text="Baskı ayarları" Margin="0"/>
+          <TextBlock Style="{StaticResource Etiket}" Text="Kalite"/>
+          <l:Bolmeli x:Name="KaliteSec" Secenekler="Hızlı|Normal|HD"/>
+          <TextBlock x:Name="KaliteNot" Style="{StaticResource Not}" Margin="2,6,0,0" FontSize="12"/>
+          <StackPanel x:Name="NoktaKap"><TextBlock Style="{StaticResource Etiket}" Text="Ton geçişi"/>
+          <ComboBox x:Name="Nokta" AutomationProperties.Name="Ton geçişi"><ComboBoxItem>Otomatik</ComboBoxItem><ComboBoxItem>Yumuşak (Floyd-Steinberg)</ComboBoxItem><ComboBoxItem>Kontrastlı (Atkinson)</ComboBoxItem><ComboBoxItem>Gazete deseni</ComboBoxItem><ComboBoxItem>Yazı ve çizim (keskin)</ComboBoxItem><ComboBoxItem>16 gri ton (yumuşak, soluk)</ComboBoxItem></ComboBox></StackPanel>
+          <l:Ayarli x:Name="Koyuluk" Ad="Koyuluk" Birim="%" EnAz="10" EnCok="100" Adim="5" Varsayilan="75"/>
+          <l:Ayarli x:Name="Kopya" Ad="Kopya" EnAz="1" EnCok="20" Varsayilan="1"/>
+          <l:Ayarli x:Name="Bosluk" Ad="Sonda ek boşluk" Birim=" mm" EnAz="0" EnCok="30" Varsayilan="0"/>
+          <CheckBox x:Name="Tasarruf" Content="Kağıt tasarrufu" Margin="0,10,0,0" ToolTip="Uzun boşlukları 4 mm'ye indirir, baskılar arasındaki boşluğu geri sararak azaltır."/>
+        </StackPanel></ScrollViewer>
+      </DockPanel></Border>
+  </Grid>
+</UserControl>

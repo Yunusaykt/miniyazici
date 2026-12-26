@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>MiniYazici</AssemblyName>
+    <RootNamespace>MiniYazici</RootNamespace>
+    <ApplicationIcon>Varlik\simge.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.1.0</Version>
+    <Product>Mini Yazıcı</Product>
+    <AssemblyTitle>Mini Yazıcı</AssemblyTitle>
+    <SatelliteResourceLanguages>tr</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+    <Using Include="System.IO" />
+    <Using Include="MiniYazici.Core.Sistem.Dil" Alias="Dil" />
+    <Resource Include="Varlik\simge.ico" />
+    <Resource Include="Varlik\simge.png" />
+    <ProjectReference Include="..\MiniYazici.Core\MiniYazici.Core.csproj" />
+  </ItemGroup>
+</Project>

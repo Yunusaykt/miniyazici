@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="Zemin" Color="#111D1A"/><SolidColorBrush x:Key="Yuzey" Color="#192925"/><SolidColorBrush x:Key="Yuzey2" Color="#22362F"/>
+  <SolidColorBrush x:Key="Kenar" Color="#2F4840"/><SolidColorBrush x:Key="Metin" Color="#E6F4F0"/><SolidColorBrush x:Key="Soluk" Color="#A3BDB6"/>
+  <SolidColorBrush x:Key="Vurgu" Color="#6FD3C1"/><SolidColorBrush x:Key="VurguUst" Color="#86DFCF"/><SolidColorBrush x:Key="VurguKoyu" Color="#8FE3D3"/>
+  <SolidColorBrush x:Key="VurguMetin" Color="#08291F"/><SolidColorBrush x:Key="VurguAcik" Color="#21443C"/>
+  <SolidColorBrush x:Key="Hata" Color="#FF9C95"/><SolidColorBrush x:Key="HataZemin" Color="#43211F"/>
+  <SolidColorBrush x:Key="Uyari" Color="#F3C77A"/><SolidColorBrush x:Key="UyariZemin" Color="#3D3018"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.HighlightBrushKey}" Color="#6FD3C1"/>
+</ResourceDictionary>

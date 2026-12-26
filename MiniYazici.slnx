@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MiniYazici.Core/MiniYazici.Core.csproj" />
+    <Project Path="src/MiniYazici/MiniYazici.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MiniYazici.Tests/MiniYazici.Tests.csproj" />
+  </Folder>
+</Solution>

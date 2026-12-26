@@ -1,0 +1,17 @@
+<l:DuzenSayfasi x:Class="MiniYazici.Sayfalar.BelgeSayfasi" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:l="clr-namespace:MiniYazici">
+  <StackPanel>
+    <TextBlock Style="{StaticResource Baslik}" Text="Belge"/>
+    <TextBlock x:Name="DosyaAdi" Style="{StaticResource Not}" Text="PDF, Word, Excel ve PowerPoint" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
+    <Button x:Name="Sec" Style="{StaticResource Ana}" Content="Belge seç" Margin="0,12,0,0"/>
+    <StackPanel x:Name="Araclar" IsEnabled="False">
+      <TextBlock Style="{StaticResource Etiket}" Text="Sayfalar"/>
+      <TextBox x:Name="Sayfalar" ToolTip="Boş bırakırsan hepsi. Örnek: 1-3, 5" AutomationProperties.Name="Sayfalar"/>
+      <TextBlock x:Name="SayfaNot" Style="{StaticResource Not}" FontSize="12" Margin="2,5,0,0"/>
+      <CheckBox x:Name="Kenar" Content="Kenar boşluklarını at" IsChecked="True" Margin="0,14,0,7" ToolTip="Yazı olabildiğince büyük çıkar"/>
+      <CheckBox x:Name="Yan" Content="Yan bas (daha büyük yazı)" ToolTip="Sayfa kağıt boyunca yatırılır, yazı daha okunaklı olur"/>
+      <CheckBox x:Name="Cizgi" Content="Sayfalar arasına çizgi koy" IsChecked="True"/>
+      <l:Ayarli x:Name="Kalin" Ad="Yazıyı koyulaştır" EnAz="0" EnCok="100" Adim="10" Varsayilan="30"/>
+    </StackPanel>
+    <TextBlock Style="{StaticResource Not}" Margin="0,18,0,0" Text="Başka bir programdan yazdırmak için o programda Ctrl+P'ye basıp &quot;Mini Yazıcı&quot;yı seçebilirsin."/>
+  </StackPanel>
+</l:DuzenSayfasi>

@@ -1,0 +1,11 @@
+<l:DuzenSayfasi x:Class="MiniYazici.Sayfalar.CizimSayfasi" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:l="clr-namespace:MiniYazici">
+  <StackPanel>
+    <TextBlock Style="{StaticResource Baslik}" Text="Çizim"/>
+    <TextBlock Style="{StaticResource Not}" Text="Fare, kalem ya da dokunmatik ekranla çiz."/>
+    <Border Background="White" BorderBrush="{DynamicResource Kenar}" BorderThickness="1" CornerRadius="6" Margin="0,10,0,0" HorizontalAlignment="Left"><Viewbox Width="268" Stretch="Uniform"><InkCanvas x:Name="Tuval" Width="384" Height="480" Background="White" AutomationProperties.Name="Çizim alanı"/></Viewbox></Border>
+    <UniformGrid Rows="1" Margin="-3,10,-3,0"><Button x:Name="Geri" Margin="3,0" Content="Geri al"/><Button x:Name="Temizle" Margin="3,0" Content="Temizle"/></UniformGrid>
+    <TextBlock Style="{StaticResource Etiket}" Text="Araç"/><l:Bolmeli x:Name="Arac" Secenekler="Kalem|Silgi"/>
+    <l:Ayarli x:Name="Kalinlik" Ad="Kalınlık" EnAz="2" EnCok="40" Varsayilan="6"/>
+    <l:Ayarli x:Name="Uzunluk" Ad="Kağıt uzunluğu" Birim=" mm" EnAz="30" EnCok="200" Adim="10" Varsayilan="60"/>
+  </StackPanel>
+</l:DuzenSayfasi>

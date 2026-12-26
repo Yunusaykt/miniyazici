@@ -1,0 +1,16 @@
+<UserControl x:Class="MiniYazici.Sayfalar.AyarSayfasi" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:l="clr-namespace:MiniYazici">
+  <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel Margin="0,0,6,0" MaxWidth="720" HorizontalAlignment="Left">
+    <TextBlock Style="{StaticResource Baslik}" Text="Ayarlar" Margin="4,0,0,10"/>
+    <Border Style="{StaticResource Kart}"><StackPanel><TextBlock Style="{StaticResource AltBaslik}" Text="Görünüm"/><l:Bolmeli x:Name="TemaSec" Secenekler="Windows ile aynı|Açık|Koyu" HorizontalAlignment="Left" Width="380"/>
+      <TextBlock Style="{StaticResource Etiket}" Text="Dil"/><l:Bolmeli x:Name="DilSec" Secenekler="Otomatik|Türkçe|English" HorizontalAlignment="Left" Width="380"/><TextBlock Style="{StaticResource Not}" FontSize="12" Margin="2,6,0,0" Text="Dil değişince program kendini yeniden açar."/></StackPanel></Border>
+    <Border Style="{StaticResource Kart}" Margin="0,12,0,0"><StackPanel><TextBlock Style="{StaticResource AltBaslik}" Text="Ctrl+P yazıcısı"/>
+      <TextBlock x:Name="CtrlNot" Style="{StaticResource Not}"/>
+      <WrapPanel Margin="0,10,0,4"><Button x:Name="CtrlKur" Style="{StaticResource Ana}" Margin="0,0,8,0" ToolTip="Windows yönetici izni ister"/><Button x:Name="CtrlKaldir" Content="Windows'tan kaldır"/></WrapPanel>
+      <CheckBox x:Name="CtrlSor" Content="Ctrl+P ile gelen işi basmadan önce sor"/><CheckBox x:Name="Koru" Content="Windows'un varsayılan yazıcısı değişmesin" ToolTip="Windows son kullanılan yazıcıyı varsayılan yapar. Açıkken, bu yazıcıya bastıktan sonra eski varsayılan yazıcın geri konur."/></StackPanel></Border>
+    <Border Style="{StaticResource Kart}" Margin="0,12,0,0"><StackPanel><TextBlock Style="{StaticResource AltBaslik}" Text="Çalışma"/>
+      <CheckBox x:Name="Oto" Content="Yazıcıya kendiliğinden bağlan"/><CheckBox x:Name="Baslangic" Content="Windows açılınca arka planda başlat"/><CheckBox x:Name="Tepsi" Content="Pencere kapanınca saat yanında çalışmaya devam et" ToolTip="Ctrl+P ve iş modu için program açık olmalı"/><CheckBox x:Name="Bildirim" Content="Bildirim göster"/></StackPanel></Border>
+    <Border Style="{StaticResource Kart}" Margin="0,12,0,0"><StackPanel><TextBlock Style="{StaticResource AltBaslik}" Text="Kayıtlar"/>
+      <l:Ayarli x:Name="Sinir" Ad="Geçmişte saklanan baskı" EnAz="10" EnCok="500" Adim="10" Varsayilan="100"/>
+      <WrapPanel Margin="0,10,0,0"><Button x:Name="Klasor" Content="Kayıt klasörünü aç" Margin="0,0,8,0"/><Button x:Name="GunlukAc" Content="Günlüğü aç"/></WrapPanel><TextBlock x:Name="Surum" Style="{StaticResource Not}" Margin="0,14,0,0"/></StackPanel></Border>
+  </StackPanel></ScrollViewer>
+</UserControl>

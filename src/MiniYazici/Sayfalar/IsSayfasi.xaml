@@ -1,0 +1,33 @@
+<UserControl x:Class="MiniYazici.Sayfalar.IsSayfasi" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:l="clr-namespace:MiniYazici">
+  <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="400"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel Margin="0,0,8,0">
+      <Border Style="{StaticResource Kart}"><StackPanel>
+        <DockPanel><Ellipse x:Name="Isik" Width="10" Height="10" Margin="0,0,9,0"/><TextBlock x:Name="DurumBaslik" Style="{StaticResource AltBaslik}" Margin="0" TextWrapping="Wrap"/></DockPanel>
+        <StackPanel x:Name="AdresKap">
+          <Border Background="{DynamicResource Yuzey2}" CornerRadius="12" Padding="14,10" Margin="0,12,0,0"><DockPanel><Button x:Name="Kopyala" DockPanel.Dock="Right" Style="{StaticResource IkonDugme}" Content="&#xE8C8;" ToolTip="IP adresini kopyala" Background="Transparent"/>
+            <StackPanel><TextBlock x:Name="AdresYazi" FontSize="22" FontWeight="SemiBold" FontFamily="Consolas"/><TextBlock x:Name="PortYazi" Style="{StaticResource Not}"/></StackPanel></DockPanel></Border>
+          <TextBlock Style="{StaticResource Not}" Margin="0,10,0,0" Text="İş sitende ya da kasa programında ağ yazıcısı ekle, bu IP'yi ve portu yaz. Kağıt genişliği: 58 mm."/></StackPanel>
+        <TextBlock x:Name="DurumNot" Style="{StaticResource Not}" Margin="0,8,0,0"/>
+        <Button x:Name="Ac" Style="{StaticResource Ana}" Content="İş modunu aç" Margin="0,12,0,0"/></StackPanel></Border>
+      <Border Style="{StaticResource Kart}" Margin="0,12,0,0"><StackPanel>
+        <TextBlock Style="{StaticResource AltBaslik}" Text="Yazıcının adresi" Margin="0,0,0,8"/>
+        <l:Bolmeli x:Name="Tur" Secenekler="Sanal IP|Bilgisayar|Yalnız burası"/>
+        <TextBlock x:Name="TurNot" Style="{StaticResource Not}" Margin="2,8,0,0"/>
+        <StackPanel x:Name="SanalKap"><DockPanel Margin="0,10,0,0"><Button x:Name="Oner" DockPanel.Dock="Right" Content="Boş adres bul" Margin="8,0,0,0"/><TextBox x:Name="Ip" AutomationProperties.Name="Sanal IP"/></DockPanel>
+          <UniformGrid Rows="1" Margin="-3,8,-3,0"><Button x:Name="Kur" Style="{StaticResource Ana}" Margin="3,0" ToolTip="Windows yönetici izni ister"/><Button x:Name="Kaldir" Margin="3,0" Content="Kaldır"/></UniformGrid></StackPanel>
+        <CheckBox x:Name="Duvar" Content="Ağdaki diğer cihazlar da yazdırabilsin" Margin="0,14,0,0" ToolTip="Güvenlik duvarında yalnızca bu adres, bu port ve yerel ağ için izin açar. Fişi gönderen program bu bilgisayardaysa gerekmez."/></StackPanel></Border>
+      <Border Style="{StaticResource Kart}" Margin="0,12,0,0"><StackPanel>
+        <TextBlock Style="{StaticResource AltBaslik}" Text="Fiş gelince" Margin="0,0,0,8"/><l:Bolmeli x:Name="Davranis" Secenekler="Hemen bas|Önce sor|Yalnız göster"/>
+        <TextBlock x:Name="DavranisNot" Style="{StaticResource Not}" Margin="2,8,0,0"/>
+        <TextBlock Style="{StaticResource Etiket}" Text="Fişin kağıt genişliği"/><l:Bolmeli x:Name="En" Secenekler="Otomatik|58 mm|80 mm"/>
+        <l:Ayarli x:Name="Koyuluk" Ad="Fiş koyuluğu" Birim="%" EnAz="10" EnCok="100" Adim="5" Varsayilan="85"/>
+        <CheckBox x:Name="Sigdir" Content="Uzun satırı alta kaydırma, sığdır" Margin="0,12,0,7" ToolTip="Kapalıyken gerçek 58 mm yazıcı gibi davranır"/><CheckBox x:Name="Ince" Content="İnce harfleri güçlendir" ToolTip="Çok ince çizgiler termal kağıtta silik çıkar. Açıkken biraz kalınlaştırılır; Ctrl+P ve belgelerde de geçerlidir."/><CheckBox x:Name="Tasarruf" Content="Kağıt tasarrufu" ToolTip="Fişteki uzun boşlukları 4 mm'ye indirir, fişler arasındaki boşluğu geri sararak azaltır. Fişin birebir ölçüsünü sınamak için kapat."/><CheckBox x:Name="Cizgi" Content="Fişler arasına kesim çizgisi bas"/></StackPanel></Border>
+      <Border Style="{StaticResource Kart}" Margin="0,12,0,0"><StackPanel>
+        <TextBlock Style="{StaticResource AltBaslik}" Text="Örnek fiş gönder" Margin="0"/><TextBlock Style="{StaticResource Not}" Margin="0,4,0,8" Text="Ağ üzerinden yollanır, gerçek siteyle aynı yoldan geçer."/>
+        <WrapPanel x:Name="Ornek" Margin="-3,0"/></StackPanel></Border>
+    </StackPanel></ScrollViewer>
+    <Grid Grid.Column="1" Margin="8,0,0,0"><Border Background="{DynamicResource Yuzey2}" CornerRadius="16"/>
+      <DockPanel Margin="16"><DockPanel DockPanel.Dock="Top" Margin="2,0,0,8"><TextBlock x:Name="Sayac" DockPanel.Dock="Right" Style="{StaticResource Not}" VerticalAlignment="Center"/><TextBlock Style="{StaticResource AltBaslik}" Margin="0" Text="Gelen fişler"/></DockPanel>
+        <TextBlock x:Name="Yok" DockPanel.Dock="Top" Style="{StaticResource Not}" Margin="2,4" Text="Henüz fiş gelmedi. İş sitesinden bir fiş yazdır ya da soldan örnek gönder."/>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel x:Name="Gelen" Margin="0,0,6,0"/></ScrollViewer></DockPanel></Grid></Grid>
+</UserControl>

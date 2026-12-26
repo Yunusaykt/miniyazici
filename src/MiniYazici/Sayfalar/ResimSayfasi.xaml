@@ -1,0 +1,24 @@
+<l:DuzenSayfasi x:Class="MiniYazici.Sayfalar.ResimSayfasi" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:l="clr-namespace:MiniYazici">
+  <StackPanel>
+    <TextBlock Style="{StaticResource Baslik}" Text="Resim"/>
+    <TextBlock x:Name="DosyaAdi" Style="{StaticResource Not}" Text="Henüz resim seçilmedi" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
+    <Button x:Name="Sec" Style="{StaticResource Ana}" Content="Resim seç" Margin="0,12,0,0"/>
+    <Button x:Name="Pano" Content="Panodan yapıştır" Margin="0,8,0,0" ToolTip="Ctrl+V. Ekran alıntısı için Win+Shift+S kullan, sonra buraya yapıştır."/>
+    <StackPanel x:Name="Araclar" IsEnabled="False">
+      <TextBlock Style="{StaticResource Etiket}" Text="Yön"/>
+      <UniformGrid Rows="1" Margin="-3,0"><Button x:Name="Sola" Margin="3,0" Content="↺ Sola"/><Button x:Name="Saga" Margin="3,0" Content="Sağa ↻"/><Button x:Name="Ayna" Margin="3,0" Content="⇋ Ayna"/></UniformGrid>
+      <l:Ayarli x:Name="Parlaklik" Ad="Parlaklık" Arti="True" EnAz="-100" EnCok="100" Adim="5"/>
+      <l:Ayarli x:Name="Karsitlik" Ad="Karşıtlık" Arti="True" EnAz="-100" EnCok="100" Adim="5"/>
+      <l:Ayarli x:Name="Netlik" Ad="Netlik" EnAz="0" EnCok="100" Adim="5"/>
+      <l:Ayarli x:Name="Boyut" Ad="Genişlik" Birim="%" EnAz="10" EnCok="100" Adim="5" Varsayilan="100"/>
+      <CheckBox x:Name="Ters" Content="Renkleri ters çevir" Margin="0,14,0,7"/>
+      <CheckBox x:Name="Kenar" Content="Beyaz kenarları kırp"/>
+      <Expander Header="Elle kırp" Foreground="{DynamicResource Metin}" Margin="0,8,0,0"><StackPanel>
+        <l:Ayarli x:Name="KUst" Ad="Üstten" Birim="%" EnAz="0" EnCok="90"/><l:Ayarli x:Name="KAlt" Ad="Alttan" Birim="%" EnAz="0" EnCok="90"/><l:Ayarli x:Name="KSol" Ad="Soldan" Birim="%" EnAz="0" EnCok="90"/><l:Ayarli x:Name="KSag" Ad="Sağdan" Birim="%" EnAz="0" EnCok="90"/></StackPanel></Expander>
+      <TextBlock Style="{StaticResource Etiket}" Text="Poster"/>
+      <l:Bolmeli x:Name="Poster" Secenekler="Tek|2 şerit|3 şerit|4 şerit"/>
+      <TextBlock Style="{StaticResource Not}" Margin="2,6,0,0" FontSize="12" Text="Şeritleri yan yana yapıştırınca resim daha büyük olur."/>
+      <Button x:Name="Sifirla" Content="Ayarları sıfırla" Margin="0,14,0,0"/>
+    </StackPanel>
+  </StackPanel>
+</l:DuzenSayfasi>
